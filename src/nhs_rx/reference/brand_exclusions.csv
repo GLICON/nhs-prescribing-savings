@@ -1,0 +1,14 @@
+bnf_prefx,description,reason
+0408010,Antiepileptic drugs,MHRA advises keeping patients on a consistent manufacturer's product for many antiepileptics
+0802020G0,Ciclosporin,Narrow therapeutic index - prescribe by brand
+0802020T0,Tacrolimus,Narrow therapeutic index - prescribe by brand
+0402030K0,Lithium carbonate,Narrow therapeutic index - prescribe by brand
+0402030Q0,Lithium citrate,Narrow therapeutic index - prescribe by brand
+0301030S0,Theophylline,Modified-release preparations are not interchangeable
+0301030C0,Aminophylline,Modified-release preparations are not interchangeable
+0301,Bronchodilator inhalers,Inhaler devices differ - a switch needs a clinical review and inhaler technique check
+0302,Corticosteroid inhalers,Inhaler devices differ - a switch needs a clinical review and inhaler technique check
+0601011,Insulins,Biological medicines - prescribe by brand
+0801,Cytotoxic and biological medicines,Biological / biosimilar medicines - prescribe by brand
+1001030,Rheumatic disease suppressants incl. biologics,Biological / biosimilar medicines - prescribe by brand
+0904,Foods for special diets,No generic equivalent concept
