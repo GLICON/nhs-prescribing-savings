@@ -19,3 +19,10 @@ jobs:
       - run: pip install ruff
       - run: ruff check . # look for mistakes in the code
       - run: ruff format --check . # check the code is neatly formatted
+      # Added tests to run:
+      - uses: actions/setup-java@v4 # Spark needs Java
+        with:
+          distribution: temurin
+          java-version: "17"
+      - run: pip install -e ".[spark,reports,dev]" # my project and its test tools
+      - run: pytest # run all the tests
