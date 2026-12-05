@@ -1,4 +1,4 @@
-# NHS Prescribing Variation & Savings Engine
+# Prescribing Variation & Savings Engine
 
 ![CI](https://github.com/GLICON/nhs-prescribing-savings/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
@@ -10,6 +10,8 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-dashboard-F2C811?logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-workbook-217346?logo=microsoftexcel&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+
+> Independent portfolio project, built on open NHS England data. Not affiliated with or endorsed by the NHS.
 
 A monthly data pipeline on **open NHS England prescribing data**. It finds where GP practices
 could save money by switching branded medicines to equivalent generics, and tests whether
